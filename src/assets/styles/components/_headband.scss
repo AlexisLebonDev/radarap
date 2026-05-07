@@ -1,0 +1,32 @@
+.c-headband {
+  width: 100vw;
+  max-width: 100%;
+  font-size: 8em;
+  font-family: $font-title;
+
+  &__track {
+    overflow: hidden;
+    padding: 20px 0;
+    background-color: $white;
+    white-space: nowrap;
+
+    &:hover &__content {
+      animation-play-state: paused;
+    }
+    
+    &__content {
+      display: inline-block;
+      animation: slide 15s linear infinite;
+    }
+  }
+}
+
+@keyframes slide {
+  from{
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+

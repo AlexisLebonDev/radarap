@@ -1,0 +1,61 @@
+.c-about {
+    padding: 20px;
+    background-color: $black;
+    color: $white;
+    display: flex;
+    justify-content: center;
+
+    @include md {
+        padding: 100px;
+    }
+
+
+    &__title{
+        display: flex;
+        justify-content: center;
+        font-family: $font-title;
+        font-size: 4em;
+
+        @include sm {
+            font-size: 7em;
+        }
+
+        @include lg {
+            font-size: 9em;
+
+        }
+
+        @include xl {
+            font-size: 11em;
+        }
+
+        &__container {
+            display: flex;
+            align-items: center;
+            height: 100%;
+        }
+    }
+
+    &__content{
+        font-family: $font-regular;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        @include md {
+            display: inline;
+        }
+
+        &__description {
+            font-size: 1.3em;
+
+            @include sm {
+                font-size: 2em;
+            }
+        }
+
+        &__btn{
+            margin-top: 30px;
+        }
+    }
+}

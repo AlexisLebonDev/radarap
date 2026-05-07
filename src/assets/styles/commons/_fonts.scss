@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'Plus Jakarta Sans Semi Bold';
+    src: url('@/assets/font/PlusJakartaSans-SemiBold.woff2') format('woff2'),
+        url('@/assets/font/PlusJakartaSans-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans ExtraBold';
+    src: url('@/assets/font/PlusJakartaSans-ExtraBold.woff2') format('woff2'),
+        url('@/assets/font/PlusJakartaSans-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('@/assets/font/PlusJakartaSans-Regular.woff2') format('woff2'),
+        url('@/assets/font/PlusJakartaSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bangers';
+    src: url('@/assets/font/Bangers-Regular.woff2') format('woff2'),
+        url('@/assets/font/Bangers-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
